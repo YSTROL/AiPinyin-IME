@@ -1,4 +1,4 @@
-# AiPinyin
+# AI 拼音输入法（AiPinyin-IME）
 
 Windows x64 拼音输入法原型。输入时实时预览中文，夹在拼音里的英文和数字可按原样保留。用 Tab 确认预览，用 Enter 保留本次原文，用 Esc 取消当前组合。
 
@@ -6,7 +6,7 @@ Windows x64 拼音输入法原型。输入时实时预览中文，夹在拼音�
 
 ## 安装与试用
 
-从 [v0.4 发布页](https://github.com/YSTROL/AiPinyin/releases/tag/v0.4) 下载 Windows x64 安装包。解压后可以用 `Profile.exe` 试用离线预览，首次安装运行 `Install.cmd`。已装 0.1 至 0.3 的用户运行 `Update.cmd`。默认使用本地词表，云端预测可选。安装、按键、云端配置和卸载见[使用说明](dist/使用说明.md)。
+从 [v0.4 发布页](https://github.com/YSTROL/AiPinyin-IME/releases/tag/v0.4) 下载 Windows x64 安装包。解压后可以用 `Profile.exe` 试用离线预览，首次安装运行 `Install.cmd`。已装 0.1 至 0.3 的用户运行 `Update.cmd`。默认使用本地词表，云端预测可选。安装、按键、云端配置和卸载见[使用说明](dist/使用说明.md)。
 
 ## 构建与测试
 
