@@ -1,0 +1,4 @@
+* text=auto
+dist/lexicon.tsv text eol=lf
+*.cmd text eol=crlf
+dist/** whitespace=-blank-at-eof,-blank-at-eol

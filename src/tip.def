@@ -1,0 +1,4 @@
+LIBRARY AiPinyin
+EXPORTS
+    DllGetClassObject
+    DllCanUnloadNow

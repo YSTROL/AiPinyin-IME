@@ -1,0 +1,11 @@
+/AI-Pinyin-Windows-x64-*/
+*.zip
+*.exe
+*.dll
+*.lib
+*.pdb
+*.log
+__pycache__/
+*.pyc
+.env
+.env.*
